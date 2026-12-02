@@ -10,11 +10,11 @@
     </div>
     <div class="card-body py-4">
         <div class="row pb-3">
-            <div class="col-6">
+            <div class="col-12 col-md-6">
              
             </div>
-            <div class="col-6 text-end">
-                <a asp-controller="Product" asp-action="Create" class="btn btn-primary">
+            <div class="col-12 col-md-6 text-md-end mt-3 mt-md-0">
+                <a asp-controller="Product" asp-action="Create" class="btn btn-primary w-100 w-md-auto">
                     <i class="bi bi-plus-circle"></i> Create New Product
                 </a>
             </div>
@@ -23,7 +23,8 @@
 
     </div>
 
-    <table class="table tabletable-bordered table-striped">
+    <div class="table-responsive">
+    <table class="table table-bordered table-striped align-middle">
         <thead>
             <tr>
                 <th>Title</th>  

@@ -1,14 +1,12 @@
 ﻿
 @model IEnumerable<Product>
-<div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
-    <main class="flex-grow-1">
-        <div class="container py-4">
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+<div class="container-fluid py-4">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-xl-4 g-4">
                 @foreach (var product in Model)
                 {
                     <div class="col">
-                        <div class="card product-card border-0 p-3 shadow border-top border-5 rounded">
-                            <img src="@product.ImageUrl" class="card-img-top rounded product-image" alt="@product.Title" />
+                        <div class="card product-card h-100 border-0 p-3 shadow border-top border-5 rounded">
+                            <img src="@product.ImageUrl" class="card-img-top rounded product-image img-fluid" alt="@product.Title" />
                             <div class="card-body pb-0 product-body">
                                 <h5 class="card-title product-title text-dark opacity-75 text-uppercase text-center">@product.Title</h5>
                                 <p class="card-text product-author text-warning text-center">by <b>@product.Author</b></p>
@@ -30,7 +28,5 @@
                         </div>
                     </div>
                 }
-            </div>
-        </div>
-    </main>
+    </div>
 </div>

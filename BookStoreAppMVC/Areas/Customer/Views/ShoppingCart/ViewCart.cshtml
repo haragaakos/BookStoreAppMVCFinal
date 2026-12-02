@@ -1,10 +1,11 @@
 ﻿@model ShoppingCart
 
-<h2>Your Shopping Cart</h2>
+<h2 class="mb-4">Your Shopping Cart</h2>
 
 @if (Model.Items.Any())
 {
-    <table class="table">
+    <div class="table-responsive">
+    <table class="table align-middle">
         <thead>
             <tr>
                 <th>Product</th>
@@ -32,11 +33,12 @@
             }
         </tbody>
     </table>
+    </div>
 
     <h4>Total: @Model.TotalPrice.ToString("C")</h4>
 
-    <form asp-action="ClearCart" method="post">
-        <button type="submit" class="btn btn-warning">Clear Cart</button>
+    <form asp-action="ClearCart" method="post" class="mb-3">
+        <button type="submit" class="btn btn-warning w-100 w-sm-auto">Clear Cart</button>
     </form>
 }
 else
